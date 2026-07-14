@@ -1,0 +1,35 @@
+# numpy>=1.24.0
+# pandas>=2.0.0
+# scikit-learn>=1.3.0
+# tensorflow>=2.13.0
+# transformers>=4.35.0
+# torch>=2.0.0
+# sentencepiece>=0.1.99
+# streamlit>=1.28.0
+# plotly>=5.17.0
+# tqdm>=4.66.0
+
+
+# NL2SQL Spider — Requirements
+# GPU install (RTX 4060, CUDA 12.1):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# CPU only:
+#   pip install torch torchvision
+
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# PyTorch (all models — LSTM + T5)
+torch>=2.0.0
+torchvision
+
+# T5 Transformer
+transformers>=4.35.0
+sentencepiece>=0.1.99
+
+# Streamlit app
+streamlit>=1.28.0
+plotly>=5.17.0
+
+tqdm>=4.66.0
